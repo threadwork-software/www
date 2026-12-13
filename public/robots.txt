@@ -1,4 +1,13 @@
 User-agent: *
 Allow: /
 
+# Data harvesters that power no assistant
+User-agent: Bytespider
+User-agent: Diffbot
+User-agent: omgili
+User-agent: AwarioSmartBot
+User-agent: AwarioRssBot
+User-agent: PetalBot
+Disallow: /
+
 Sitemap: https://threadworksoftware.com/sitemap-index.xml
