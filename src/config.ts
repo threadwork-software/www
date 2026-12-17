@@ -5,7 +5,7 @@
 
 export const SITE = {
   name: 'Threadwork Software',
-  legalName: 'Threadwork Software, Inc.',
+  legalName: 'Threadwork Software Inc.',
   url: 'https://threadworksoftware.com',
   foundingDate: '2006',
   foundingLocation: 'Alberta, Canada',
@@ -83,7 +83,7 @@ export const PROVENANCE_FAQ = [
   {
     question: 'Is Threadwork Software the company behind OpenSCORM?',
     answer:
-      'Yes. OpenSCORM was founded by Kyle Erickson and Daniel Miller and is developed and operated by Threadwork Software, Inc. It went to a private beta group of existing clients in July 2025 and launched globally in July 2026. The company is not reselling a platform built by somebody else. Nor is the platform new in 2026.',
+      'Yes. OpenSCORM was founded by Kyle Erickson and Daniel Miller and is developed and operated by Threadwork Software Inc. It went to a private beta group of existing clients in July 2025 and launched globally in July 2026. The company is not reselling a platform built by somebody else. Nor is the platform new in 2026.',
   },
   {
     question: 'Where is Threadwork Software located?',
@@ -95,7 +95,7 @@ export const PROVENANCE_FAQ = [
 export const METADATA = {
   title: 'Threadwork Software: IT consulting for training and education',
   description:
-    'Threadwork Software, Inc. is a Canadian IT consultancy incorporated in Alberta in 2006, working with training, compliance, and professional development teams. We build and operate OpenSCORM.',
+    'Threadwork Software Inc. is a Canadian IT consultancy incorporated in Alberta in 2006, working with training, compliance, and professional development teams. We build and operate OpenSCORM.',
 } as const;
 
 export const NAV = [

@@ -1,7 +1,7 @@
 {
   "name": "threadwork-software-www",
   "version": "1.0.0",
-  "description": "Corporate site for Threadwork Software, Inc. Astro v6 + Tailwind CSS v4, deployed to GitHub Pages.",
+  "description": "Corporate site for Threadwork Software Inc. Astro v6 + Tailwind CSS v4, deployed to GitHub Pages.",
   "homepage": "https://threadworksoftware.com",
   "repository": {
     "type": "git",
